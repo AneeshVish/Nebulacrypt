@@ -109,7 +109,3 @@ Compress-Archive -Path .\core, .\release, .\requirements.txt -DestinationPath NE
 
 - Deterministic KDF metadata (salt, iterations, context) is stored in each `.nebulacrypt` package.
 - The cipher pipeline has invertible steps (`_apply_bit_permutation`, `_mix_columns` with exact inverse) ensuring correct round-trip.
-
-## Support
-
-If you need a PDF/PNG of the architecture or customized tables for the paper, run the aggregator or let us know and we’ll generate them.
